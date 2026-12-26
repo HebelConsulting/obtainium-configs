@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "exportedAt": "2026-12-26T09:36:11Z",
+  "appVersion": "",
+  "apps": [
+    {
+      "id": "aero.skydemon.skydemonandroid",
+      "url": "https://skydemon.aero/start/android",
+      "author": "Divelements Limited",
+      "name": "SkyDemon",
+      "installedVersion": null,
+      "latestVersion": "4.3.5",
+      "apkUrls": "[]",
+      "otherAssetUrls": "[]",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"intermediateLink\": [], \"customLinkFilterRegex\": \"start/android\\\\?version=\\\\d+\\\\.\\\\d+\\\\.\\\\d+\", \"filterByLinkText\": false, \"matchLinksOutsideATags\": false, \"skipSort\": false, \"reverseSort\": false, \"sortByLastLinkSegment\": false, \"versionExtractWholePage\": false, \"requestHeader\": [{\"requestHeader\": \"User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36\"}], \"defaultPseudoVersioningMethod\": \"partialAPKHash\", \"trackOnly\": false, \"versionExtractionRegEx\": \"version=(\\\\d+\\\\.\\\\d+\\\\.\\\\d+)\", \"matchGroupToUse\": \"$1\", \"versionDetection\": true, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"SkyDemon\", \"appAuthor\": \"Divelements Limited\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"SkyDemon VFR flight planning and in-flight navigation for Android.\", \"refreshBeforeDownload\": false}",
+      "lastUpdateCheck": null,
+      "pinned": false,
+      "disabled": false,
+      "categories": [
+        "Maps & Navigation"
+      ],
+      "releaseDate": null,
+      "changeLog": null,
+      "releaseUrl": null,
+      "overrideSource": "HTML",
+      "allowIdChange": false
+    }
+  ],
+  "settings": null
+}

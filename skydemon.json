@@ -1,0 +1,9 @@
+{
+  "id": "aero.skydemon.skydemonandroid",
+  "url": "https://skydemon.aero/start/android",
+  "author": "Divelements Limited",
+  "name": "SkyDemon",
+  "preferredApkIndex": 0,
+  "additionalSettings": "{\"intermediateLink\": [], \"customLinkFilterRegex\": \"start/android\\\\?version=\\\\d+\\\\.\\\\d+\\\\.\\\\d+\", \"filterByLinkText\": false, \"matchLinksOutsideATags\": false, \"skipSort\": false, \"reverseSort\": false, \"sortByLastLinkSegment\": false, \"versionExtractWholePage\": false, \"requestHeader\": [{\"requestHeader\": \"User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36\"}], \"defaultPseudoVersioningMethod\": \"partialAPKHash\", \"trackOnly\": false, \"versionExtractionRegEx\": \"version=(\\\\d+\\\\.\\\\d+\\\\.\\\\d+)\", \"matchGroupToUse\": \"$1\", \"versionDetection\": true, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"SkyDemon\", \"appAuthor\": \"Divelements Limited\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"SkyDemon VFR flight planning and in-flight navigation for Android.\", \"refreshBeforeDownload\": false}",
+  "overrideSource": "HTML"
+}
