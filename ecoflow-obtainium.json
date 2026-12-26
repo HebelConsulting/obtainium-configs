@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "exportedAt": "2026-12-26T19:05:06Z",
+  "appVersion": "",
+  "apps": [
+    {
+      "id": "com.ecoflow",
+      "url": "https://www.ecoflow.com/eu/app",
+      "author": "Hong Kong EcoFlow Innovation Technology Limited",
+      "name": "EcoFlow",
+      "installedVersion": null,
+      "latestVersion": "6.19.3.30",
+      "apkUrls": "[]",
+      "otherAssetUrls": "[]",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"intermediateLink\": [], \"customLinkFilterRegex\": \"app-release\\\\.apk\", \"filterByLinkText\": false, \"matchLinksOutsideATags\": false, \"skipSort\": false, \"reverseSort\": false, \"sortByLastLinkSegment\": false, \"versionExtractWholePage\": false, \"requestHeader\": [{\"requestHeader\": \"User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36\"}], \"defaultPseudoVersioningMethod\": \"partialAPKHash\", \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"EcoFlow\", \"appAuthor\": \"Hong Kong EcoFlow Innovation Technology Limited\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Control, monitor, and automate EcoFlow power stations, batteries, and solar systems.\", \"refreshBeforeDownload\": false}",
+      "lastUpdateCheck": null,
+      "pinned": false,
+      "disabled": false,
+      "categories": [
+        "Tools"
+      ],
+      "releaseDate": null,
+      "changeLog": null,
+      "releaseUrl": null,
+      "overrideSource": "HTML",
+      "allowIdChange": false
+    }
+  ],
+  "settings": null
+}
